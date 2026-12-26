@@ -1,0 +1,6 @@
+{
+  "name": "HomePlan 3D",
+  "description": "Ứng dụng thiết kế nhà 2D/3D nhanh chóng với công cụ dựng tường, vách, kích thước dim, kéo thả nội thất, góc nhìn đi bộ 3D như game và trình chỉnh sửa bản vẽ SVG nhiều lớp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
